@@ -10,7 +10,7 @@
 
 General Use: You are free to use this Voicebank for any personal, non-commercial projects (covers, original songs, videos, etc.).
 
-Commercial Use (Voicebank Only): You are permitted to use the Voicebank in commercial audio projects (e.g., monetized YouTube videos, Spotify releases, game soundtracks) without seeking prior permission.
+Commercial Use (Voicebank Only): You are permitted to use the Voicebank in commercial audio projects (e.g., monetized YouTube videos, Spotify releases, game soundtracks) without seeking prior permission. Though you have to get permisson if you're using voicechanger Voicebanks such as RVC and Diff-SVC or when the program's own terms of service (TOS) prohibit its use for commercial purposes.
 
 Modification & Derivative Works: You are allowed to edit the configuration files (oto.ini) and modify the audio samples. You may also use the original samples to train new voice models (e.g., RVC, DiffSinger, ENUNU) and distribute those models, provided that you clearly credit the original creator (see Section 4).
 
